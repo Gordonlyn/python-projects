@@ -8,7 +8,7 @@ Small Python programs I designed and wrote by hand. Two of them started as optio
 | [`parabola_simulation.py`](parabola_simulation.py) | Steps a projectile through time and draws its path from the speed and angle you enter. |
 | [`karel_maze/`](karel_maze/) | Karel the robot searches a 20 × 20 maze by following the left-hand wall. |
 
-A larger project that grew out of the same course has its own repository: [gpt-trader](https://github.com/Gordonlyn/LGYNN), a terminal trading simulator with GPT suggestions.
+A larger project that grew out of the same course has its own repository: [gpt-trader](https://github.com/Gordonlyn/gpt-trader), a terminal trading simulator with GPT suggestions.
 
 ## Run
 
